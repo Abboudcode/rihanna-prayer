@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B3D2E",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "org.noorprayer.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "org.noorprayer.app",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Rihanna Prayer uses your location to calculate accurate Shia (Jafari) prayer times and the Qibla direction.",
+        "NSMotionUsageDescription": "Rihanna Prayer uses the compass sensor to point you toward the Kaaba."
+      },
+      "supportsTablet": true
+    },
+    "name": "Rihanna Prayer",
+    "orientation": "portrait",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Rihanna Prayer uses your location to calculate accurate Shia (Jafari) prayer times and the Qibla direction."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/sounds/azan_halawaji.wav",
+            "./assets/sounds/azan_moazenzadeh.wav",
+            "./assets/sounds/azan_hussaini.wav",
+            "./assets/sounds/azan_mansouri.wav"
+          ]
+        }
+      ],
+      "expo-audio"
+    ],
+    "scheme": "noorprayer",
+    "slug": "noor-prayer",
+    "owner": "mohabouds-team",
+    "extra": {
+      "eas": {
+        "projectId": "5372301a-ae7e-45be-aaff-40dae91487d8"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/5372301a-ae7e-45be-aaff-40dae91487d8"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
